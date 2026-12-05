@@ -4,6 +4,12 @@ Time-synced lyrics for the song you are listening to — on the iPhone Lock Scre
 
 **Version 1.5.4** · iOS 26 · iPhone + CarPlay · made by Galandaru Swalaganata
 
+## Download
+
+**[⬇︎ Download NadaDrive.ipa (latest release)](https://github.com/swlgnt/NadaDrive/releases/latest/download/NadaDrive.ipa)** · [All releases](https://github.com/swlgnt/NadaDrive/releases)
+
+The IPA is not signed for the App Store. Install it with SideStore or AltStore, which sign it with your own Apple ID.
+
 ## Screenshots
 
 | Lock Screen | Dynamic Island | Now Playing | Lyrics | Style |

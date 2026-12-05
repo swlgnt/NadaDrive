@@ -4,6 +4,16 @@ Time-synced lyrics for the song you are listening to — on the iPhone Lock Scre
 
 **Version 1.5.4** · iOS 26 · iPhone + CarPlay · made by Galandaru Swalaganata
 
+## Screenshots
+
+| Lock Screen | Dynamic Island | Now Playing | Lyrics | Style |
+|---|---|---|---|---|
+| <img src="screenshots/01-lock-screen.png" width="180"> | <img src="screenshots/02-dynamic-island.png" width="180"> | <img src="screenshots/03-now-playing.png" width="180"> | <img src="screenshots/04-lyrics.png" width="180"> | <img src="screenshots/05-style-layout.png" width="180"> |
+
+| Card background | Music apps | Widgets & automation | Diagnostics | About |
+|---|---|---|---|---|
+| <img src="screenshots/06-style-background.png" width="180"> | <img src="screenshots/07-settings-music-apps.png" width="180"> | <img src="screenshots/08-settings-widgets.png" width="180"> | <img src="screenshots/09-settings-diagnostics.png" width="180"> | <img src="screenshots/10-about.png" width="180"> |
+
 ## Features
 
 - **Follows Apple Music automatically**: lyrics start when a song plays, change with Next/Previous and end when the music stops. No need to open the app.

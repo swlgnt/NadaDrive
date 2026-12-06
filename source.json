@@ -1,0 +1,70 @@
+{
+  "name": "NadaDrive",
+  "identifier": "id.galandaru.NadaDrive.source",
+  "sourceURL": "https://swlgnt.github.io/NadaDrive/source.json",
+  "website": "https://swlgnt.github.io/NadaDrive",
+  "iconURL": "https://swlgnt.github.io/NadaDrive/icon.png",
+  "apps": [
+    {
+      "name": "NadaDrive",
+      "bundleIdentifier": "id.galandaru.NadaDrive",
+      "developerName": "GS",
+      "subtitle": "Music and lyrics for iPhone and CarPlay",
+      "localizedDescription": "Follow along with lyrics on your iPhone and CarPlay using Live Activities and widgets. The Now Playing widget shows the song title, artist, and album artwork.",
+      "iconURL": "https://swlgnt.github.io/NadaDrive/icon.png",
+      "versions": [
+        {
+          "version": "1.5.4",
+          "buildVersion": "15",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/swlgnt/NadaDrive/releases/download/v1.5.4/NadaDrive.ipa",
+          "size": 891039,
+          "minOSVersion": "26.0",
+          "localizedDescription": "The Now Playing widget can now look up lyrics for Apple Music tracks even when the shared App Group is unavailable. It also checks the iTunes catalog for missing album artwork."
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "NadaDrive reads the title, artist and position of the song in the Music app to follow its lyrics and control playback.",
+          "NSLocationWhenInUseUsageDescription": "Optional: location only keeps NadaDrive running in the background so lyrics keep changing while the iPhone is locked. Your location is never stored or sent."
+        }
+      },
+      "screenshots": [
+        {
+          "imageURL": "https://swlgnt.github.io/NadaDrive/screenshots/03-now-playing.png",
+          "width": 590,
+          "height": 1279
+        },
+        {
+          "imageURL": "https://swlgnt.github.io/NadaDrive/screenshots/01-lock-screen.png",
+          "width": 590,
+          "height": 1279
+        },
+        {
+          "imageURL": "https://swlgnt.github.io/NadaDrive/screenshots/02-dynamic-island.png",
+          "width": 590,
+          "height": 1279
+        },
+        {
+          "imageURL": "https://swlgnt.github.io/NadaDrive/screenshots/04-lyrics.png",
+          "width": 590,
+          "height": 1279
+        },
+        {
+          "imageURL": "https://swlgnt.github.io/NadaDrive/screenshots/05-style-layout.png",
+          "width": 590,
+          "height": 1279
+        },
+        {
+          "imageURL": "https://swlgnt.github.io/NadaDrive/screenshots/06-style-background.png",
+          "width": 590,
+          "height": 1279
+        }
+      ]
+    }
+  ],
+  "news": []
+}

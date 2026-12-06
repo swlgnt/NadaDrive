@@ -1,8 +1,0 @@
-.DS_Store
-build/
-dist/
-DerivedData/
-*.ipa
-*.xcuserstate
-xcuserdata/
-*.xcworkspace/xcuserdata/

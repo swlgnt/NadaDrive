@@ -1,3 +1,0 @@
-// Replace this value with your own reverse-DNS identifier before device signing.
-NADA_BASE_ID = id.galandaru.NadaDrive
-NADA_GROUP = group.$(NADA_BASE_ID)

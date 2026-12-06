@@ -2,9 +2,11 @@
 
 Time-synced lyrics for the song you are listening to — on the iPhone Lock Screen, in the Dynamic Island, on the CarPlay Dashboard and in Home Screen and CarPlay widgets.
 
-**Version 1.5.4** · iOS 26 · iPhone + CarPlay · made by Galandaru Swalaganata
+**Version 1.5.4** · iOS 26 · iPhone + CarPlay · made by GS
 
 ## Download
+
+[Install NadaDrive with AltStore Classic](https://swlgnt.github.io/NadaDrive/) · [AltStore source URL](https://swlgnt.github.io/NadaDrive/source.json)
 
 **[⬇︎ Download NadaDrive.ipa (latest release)](https://github.com/swlgnt/NadaDrive/releases/latest/download/NadaDrive.ipa)** · [All releases](https://github.com/swlgnt/NadaDrive/releases)
 
